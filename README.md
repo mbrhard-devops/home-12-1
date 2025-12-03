@@ -149,7 +149,7 @@ CREATE TABLE ProjectAssignments (
 );
 ```
 
-![Elasticsearch](img/HW-11-3-01.png)
+![Схема БД](img/HW-12-1-01.png)
 
 ---
 
